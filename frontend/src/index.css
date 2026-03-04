@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --color-brand-primary: #FFEB3B;
+  --color-brand-coral: #F88379;
+  --color-brand-blue: #82C8E5;
+  --color-brand-beige: #E6D8C4;
+}
+
+@layer base {
+  body {
+    @apply m-0 p-0 antialiased text-gray-900 bg-brand-beige;
+  }
+}
+
+@keyframes reveal-text {
+  0% {
+    max-width: 0;
+  }
+
+  50% {
+    max-width: 100%;
+  }
+
+  100% {
+    max-width: 100%;
+  }
+}
+
+.animate-reveal-loop {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  animation: reveal-text 4s infinite cubic-bezier(0.4, 0, 0.2, 1);
+  border-right: 2px solid var(--color-brand-blue);
+  /* Optional cursor effect */
+}
