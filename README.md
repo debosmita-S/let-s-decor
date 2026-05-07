@@ -79,5 +79,3 @@ You will need two terminal windows.
 - **Admin User**: `admin@example.com` / `password123`
 - **Standard User**: `john@example.com` / `password123`
 
----
-*Built via Antigravity AI.*
